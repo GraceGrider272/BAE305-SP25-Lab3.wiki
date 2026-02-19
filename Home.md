@@ -6,15 +6,17 @@
 ## Introduction:
 The purpose of this lab was to analyze basic DC circuits and verify Kirchhoff's Voltage Law (KVL), Kirchhoff's Current Law (KCL), Thevenin's theorem, and Norton's theorem. A soldered series circuit and a prototype parallel circuit were constructed and tested using a Digital Multimeter (DMM) and DC power supply. 
 
-Measured voltage and current were compared with theoretical values calculated using Ohm's Law and circuit analysis. The results showed strong agreement between theoretical and experimental values, confirming the validity of KVL, KCL, and Thevenin/Norton equivalents within normal experimental error. 
+Measured voltage and current were compared with theoretical values calculated using Ohm's Law and circuit analysis. The results showed strong agreement between theoretical and experimental values, confirming the validity of KVL, KCL, and Thevenin/Norton equivalents within normal experimental error. In addition, proper soldering techniques were practiced by constructing a series circuit on a solder protoboard. 
+
 ## Methods/Tests 
+
 **Equipment Used**
 * Digital Multimeter (DMM)
 * DC Power Supply
 * Soldering station
 * Solder protoboard 
 * Breadboard 
-* Resistors (measured prior to use) 
+* Resistors (measured before use) 
 
 **Procedure Summary**
 1. Verified resistor values using DMM
@@ -28,7 +30,17 @@ Measured voltage and current were compared with theoretical values calculated us
  * Short-circuit current (IN)
  * Equicalnet resistance (RTH)
 
+** Soldering Procedure**
+
+A simple series circuit was constructed on a solder protoboard to develop proper soldering technique. The soldering iron was allowed to reach operating temperature before use. Component leads were inserted through the protoboard, mechanically secured, and then soldered by heating both the pad and the lead simultaneously. 
+
+Care was taken to avoid cold solder joints, excessive solder, and component overheating. There was one small error with excessive solder, which was easily corrected to allow the circuit to operate. Personal protective equipment, including safety glasses, was worn throughout the soldering process. 
+
 ## Results 
+
+**Soldering Results**
+
+The serires curcuit was successfully assembled and electrically functional after soldering. All resistor connections were mechanically secure and electrically continuous. No visible solder bridges or cold joints were observed during inspection. 
 
 **Verified Resistor Values**
 | Value | Measured |
@@ -72,7 +84,7 @@ Power Supply = 9.96V
 | I5 | -1.54mA |
 >* Negative signs are an indication of reversed DMM leads when taking measurements
 
-*KCL is verified: Sum of entering currents ≈ sum leaving currents 
+*KCL is verified: Sum of entering currents ≈ = Sum of leaving currents 
 
 **Thevenin-Norton Equivalent**
 | Variable | Measured | Calculated |
@@ -84,7 +96,11 @@ Power Supply = 9.96V
 * Agreement within ~2% 
 
 
-## Discussion: 
+## Discussion 
+
+**Solfering Skills**
+
+The soldering exercise demonstrated the importance of proper heating technique, joint cleanliness, and controlled solder application. Good solder joints appeared smooth and shiny, indicating proper wetting of the pad and component lead. The successful operation of the series circuit confirmed that reliable electrical connections were achieved. Any minor cosmetic imperfections did not affect the circuit's performance. 
 
 **Question 1: KCL**
 
@@ -116,7 +132,7 @@ The total resistor power (sum of I^2R) closely matched the supplied power. Small
 
 Calculated and measured values of VTH, IN, and RTH agreed within ~ 2%. This experimentally confirms Thevenin's and Norton's theorems. 
 
-## Conclusion: 
+## Conclusion 
 
 This laboratory exercise successfully verified Kirchhoff's Voltage Law and Kirchhoff's Current Law by directly measuring voltages and currents in series and parallel circuits. The experimental data closely matched the calculated theoretical values. 
 
