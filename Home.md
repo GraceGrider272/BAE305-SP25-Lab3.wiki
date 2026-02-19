@@ -30,13 +30,28 @@ Measured voltage and current were compared with theoretical values calculated us
 
 ## Results 
 
+**Verified Resistor Values**
+| Value | Measured |
+|---|---|
+| 1kΩ | 998Ω |
+| 2.2kΩ | 2.18kΩ |
+| 5.1kΩ | 5.05kΩ |
+| 4.7kΩ | 4.82kΩ |
+| 6.8kΩ | 6.73kΩ |
+| 15kΩ | 1 4.92kΩ |
+| 22kΩ | 218kΩ |
+
 **Series Circuit (10V)**
+
 Measured current: 1.22mA
 
 Voltage drops:
-* 1kΩ → 6.127V
-* 2.2kΩ → 2.641V
-* 5.1kΩ → 1.202V
+
+| Resistor | Voltage Drop | Current |
+|---|---|---|
+| 1kΩ | 6.127V | 1.22mA |
+| 2.2kΩ | 2.641V | 1.22mA |
+| 5.1kΩ | 1.202V | 1.22mA |
 
 Sum of Drops:
 
@@ -46,10 +61,29 @@ Power Supply = 9.96V
 
 This confirms KVL 
 
-Results: Data or outcome from the work. Should include:
-Tables
-Drawings
-Pictures
+**Parallel Circuit Currents**
+
+
+| Current | Measured |
+|---|---|
+| I1 | 1.73mA |
+| I23 | 0.16mA |
+| I4 | -15.3μA |
+| I5 | -1.54mA |
+>* Negative signs are an indication of reversed DMM leads when taking measurements
+
+KCL is verified: Sum of entering currents ≈ sum leaving currents 
+
+**Thevenin-Norton Equivalent**
+| Variable | Measured | Calculated |
+|---|---|---|
+| VTH | 9.5V | 9.5V|
+| IN | 2.41mA | 2.37mA |
+| RTH | 4.011kΩ | 3.94kΩ |
+
+* Agreement within ~2% 
+
+
 Discussion: What you can learn from the results obtained. Should include:
 Answers to proposed questions.
 Conclusion: Most important things derived/learned from the lab and report (one or two paragraphs).
