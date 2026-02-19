@@ -86,10 +86,10 @@ Power Supply = 9.96V
 
 | Voltage | Measured Magnitude | Equation | Calculated Voltages |
 |---|---|---|---|
-| V1 ||||
-| V2 ||||
-| V3 ||||
-| V4 ||||
+| V1 | 8.5V |1.73mA(4.82kΩ) | 8.338V |
+| V2 | 3.35V | 0.16mA(21.65kΩ) | 3.464V |
+| V3 | 3.35V | 15.3μA(220kΩ) | 3.366V |
+| V4 | 3.35V | 1.54mA(2.2kΩ) | 3.388V |
 * KCL is verified: Sum of entering currents ≈ = Sum of leaving currents 
 
 **Thevenin-Norton Equivalent**
