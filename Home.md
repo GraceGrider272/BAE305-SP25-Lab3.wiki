@@ -86,11 +86,11 @@ Power Supply = 9.96V
 
 ## Discussion: 
 
-**Question 1: KCL***
+**Question 1: KCL**
 
 The algebraic sum of the currents at the node was approximately zero. Minor differences are due to resistor tolerance, DMM precision, and rounding error. Therefore, KCL is verified. 
 
-** Question 2: KVL**
+**Question 2: KVL**
 
 Measured and calculated voltage drops were in close agreement. The total voltage drop equaled the source voltage within measurement error, confirming KVL. 
 
@@ -98,10 +98,26 @@ Measured and calculated voltage drops were in close agreement. The total voltage
 
 Power supplied: 
 
+$$
+\eqalign{
+P=VI
+}
+$$
 
+$$
+\eqalign{
+P=11.92V × 1.73mA ≈ 0.0206 W
+}
+$$
 
+The total resistor power (sum of I^2R) closely matched the supplied power. Small differences are due to measurement uncertainty. 
 
+**Question 4: Thevenin & Norton**
 
-
+Calculated and measured values of VTH, IN, and RTH agreed within ~ 2%. This experimentally confirms Thevenin's and Norton's theorems. 
 
 ## Conclusion: 
+
+This laboratory exercise successfully verified Kirchhoff's Voltage Law and Kirchhoff's Current Law by directly measuring voltages and currents in series and parallel circuits. The experimental data closely matched the calculated theoretical values. 
+
+Additionally, Thevenin's and Norton's theorems were validated by measuring the open-circuit voltage, short-circuit current, and equivalent resistance of the circuit. Minor discrepancies were attributed to resistor tolerance and instrument precision. Overall, the lab demonstrated that practical circuit behavior closely follows theoretical predictions. 
