@@ -30,7 +30,7 @@ Measured voltage and current were compared with theoretical values calculated us
  * Short-circuit current (IN)
  * Equicalnet resistance (RTH)
 
-** Soldering Procedure**
+**Soldering Procedure**
 
 A simple series circuit was constructed on a solder protoboard to develop proper soldering technique. The soldering iron was allowed to reach operating temperature before use. Component leads were inserted through the protoboard, mechanically secured, and then soldered by heating both the pad and the lead simultaneously. 
 
@@ -71,7 +71,7 @@ Sum of Drops:
 
 Power Supply = 9.96V 
 
-*This confirms KVL 
+* This confirms KVL 
 
 **Parallel Circuit Currents**
 
@@ -84,7 +84,7 @@ Power Supply = 9.96V
 | I5 | -1.54mA |
 >* Negative signs are an indication of reversed DMM leads when taking measurements
 
-*KCL is verified: Sum of entering currents ≈ = Sum of leaving currents 
+* KCL is verified: Sum of entering currents ≈ = Sum of leaving currents 
 
 **Thevenin-Norton Equivalent**
 | Variable | Measured | Calculated |
