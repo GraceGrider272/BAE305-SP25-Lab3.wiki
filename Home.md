@@ -84,6 +84,12 @@ Power Supply = 9.96V
 | I5 | -1.54mA |
 >* Negative signs are an indication of reversed DMM leads when taking measurements
 
+| Voltage | Measured Magnitude | Equation | Calculated Voltages |
+|---|---|---|---|
+| V1 ||||
+| V2 ||||
+| V3 ||||
+| V4 ||||
 * KCL is verified: Sum of entering currents ≈ = Sum of leaving currents 
 
 **Thevenin-Norton Equivalent**
