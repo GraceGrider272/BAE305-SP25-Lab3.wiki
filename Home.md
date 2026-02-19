@@ -59,7 +59,7 @@ Sum of Drops:
 
 Power Supply = 9.96V 
 
-This confirms KVL 
+*This confirms KVL 
 
 **Parallel Circuit Currents**
 
@@ -72,7 +72,7 @@ This confirms KVL
 | I5 | -1.54mA |
 >* Negative signs are an indication of reversed DMM leads when taking measurements
 
-KCL is verified: Sum of entering currents ≈ sum leaving currents 
+*KCL is verified: Sum of entering currents ≈ sum leaving currents 
 
 **Thevenin-Norton Equivalent**
 | Variable | Measured | Calculated |
@@ -84,6 +84,24 @@ KCL is verified: Sum of entering currents ≈ sum leaving currents
 * Agreement within ~2% 
 
 
-Discussion: What you can learn from the results obtained. Should include:
-Answers to proposed questions.
-Conclusion: Most important things derived/learned from the lab and report (one or two paragraphs).
+## Discussion: 
+
+**Question 1: KCL***
+
+The algebraic sum of the currents at the node was approximately zero. Minor differences are due to resistor tolerance, DMM precision, and rounding error. Therefore, KCL is verified. 
+
+** Question 2: KVL**
+
+Measured and calculated voltage drops were in close agreement. The total voltage drop equaled the source voltage within measurement error, confirming KVL. 
+
+**Question 3: Power Comparison**
+
+Power supplied: 
+
+
+
+
+
+
+
+## Conclusion: 
