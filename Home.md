@@ -30,9 +30,15 @@ The completed circuit was powered with V_(in) = 10V. Voltage drops across each r
 
 A series-parallel circuit was constructed on a breadboard with V_(in) = 12V. Resistor values were verified prior to installation. 
 
+![2 1 with DC](https://github.com/user-attachments/assets/f9829768-8c08-4782-9ef6-5305fbcf5e6f)
+> Set up of the circuit wired to the DC power supply
+
 * Part 2.1: Verification of KCL - currents through each branch were measured using the DMM in current mode. Care was taken to verify meter setting and lead placement before each measurement. 
 
 * Part 2.2: Verification of KVL - Voltages across each resistor were measured using the DMM. Expected voltage drops were calculated using Ohm's Law and the measured currents. 
+
+![2 2 DMM ](https://github.com/user-attachments/assets/a4903b7b-8ee1-4371-b1d0-258ccccde2c4)
+>Set up of DMM measurement of current 
 
 * Part 2.3: Thevenin and Norton Equivalent - The load resistor R_5 was removed. The open-circuit voltage across the load terminals was measured to obtain V_(TH). The terminals were then shorted through the DMM (current mode) to measure the Norton current I_N. Finally, the power supply was removed, and the equivalent resistance seen at the load terminals was measured using the ohmeter function to obtain R_(TH). 
 
@@ -100,12 +106,20 @@ $$
 | R_(TH) | 4.011kΩ | 3.94kΩ |
 > Table 5
 
+![VTH](https://github.com/user-attachments/assets/7eaf7274-86d8-4fd7-8f46-9524634db803)
+> Measurement taken of V_(TH) with DMM 
+
+![Rth+Rn](https://github.com/user-attachments/assets/8a83618b-b0a4-4ebf-99b5-167c5bfb06fc)
+> Measurement taken of R_(TH)/R_N with DMM 
 
 ## Discussion 
 
 ### Objective 1 - Soldering Performance 
 
-The soldering exercise successfully demonstrated proper soldering technique. The solder joints formed on the protoboard were smooth and shiny, indicating adequate heating and proper wetting of both the component leads and copper pads. The completed series circuit functioned correctly on the first power-up, confirming good electrical continuity. Thus, the exercise reinforced the importance of heating both the pad and the lead simultaneously, avoiding cold joints, and applying an appropriate amount of solder. 
+The soldering exercise successfully demonstrated proper soldering technique. The solder joints formed on the protoboard were smooth and shiny, indicating adequate heating and proper wetting of both the component leads and copper pads. The completed series circuit functioned correctly on the first power-up, confirming good electrical continuity. Thus, the exercise reinforced the importance of heating both the pad and the lead simultaneously to avoid cold joints and of applying an appropriate amount of solder. 
+
+![IMG_9578](https://github.com/user-attachments/assets/b9a99731-3ca0-48c1-80d3-09019815a11f)
+> Image of completed soldered circuit 
 
 ### Objective 2 - Parallel 
 
@@ -119,6 +133,9 @@ Kirchhoff's Current Law states that the algebraic sum of the currents entering a
 * I_5 = -1.54mA
 
 The negative signs indicate the meter leads were reversed, meaning those currents flow in the opposite direction of the assumed direction. When accounting for current directions, the total current entering the node approximately equals the total current leaving the node within experimental error. Small discrepancies are attributed to resistor tolerances, Dmm acuracy limits, and rounding. Therefore, the measured currents are in agreement with Kirchhoff's Current Law. 
+
+![2 1 circuit ](https://github.com/user-attachments/assets/f6c57a20-2ea9-45a6-a574-9c30151c9531)
+> Example setup of DMM readings of current measurements 
 
 **Discussion Question 2 - Verification of KVL**
 
